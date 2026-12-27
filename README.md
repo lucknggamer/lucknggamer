@@ -14,3 +14,16 @@ The data comes from [Slotmill Demo](https://slotmill.app/), an independent guide
 - [Report an error](https://slotmill.app/contact/)
 
 The website contains affiliate links. The data files do not. 18+
+
+## PG Soft games
+
+[pg-soft-open-data](https://github.com/lucknggamer/pg-soft-open-data) lists the published RTP, hit rate, volatility and maximum win of 174 PG Soft games as CSV and JSON, under CC BY 4.0. For 148 of them it also has the record of a 100-play demo session.
+
+The data comes from [PGDemoHub](https://pgdemohub.app/), an independent guide to PG Soft demo games. It is not the game studio, whose website is [pgsoft.com](https://www.pgsoft.com/).
+
+- [RTP analysis](https://pgdemohub.app/research/pg-soft-rtp-analysis/)
+- [Demo test records](https://pgdemohub.app/research/pg-soft-demo-tests/)
+- [How the figures are checked](https://pgdemohub.app/methodology/)
+- [Corrections](https://pgdemohub.app/corrections/)
+
+The website contains affiliate links. The data files do not. 18+
