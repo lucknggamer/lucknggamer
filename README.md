@@ -27,3 +27,16 @@ The data comes from [PGDemoHub](https://pgdemohub.app/), an independent guide to
 - [Corrections](https://pgdemohub.app/corrections/)
 
 The website contains affiliate links. The data files do not. 18+
+
+## NetEnt games
+
+[netspinhub-rtp-data](https://github.com/lucknggamer/netspinhub-rtp-data) sets the catalog RTP of 263 NetEnt games beside every RTP figure on the rules screen of the free demo, as CSV and JSON, under CC BY 4.0. Of the 221 games with both, 89 rules screens state more than one figure, and for 11 games the catalog figure is not on the rules screen at all.
+
+The data comes from [NetSpinHub](https://netspinhub.com/), an independent guide to NetEnt demo games. It is not the game studio, whose website is [netent.com](https://netent.com/).
+
+- [RTP study](https://netspinhub.com/data/netent-rtp-study-2026/)
+- [How the figures are checked](https://netspinhub.com/methodology/)
+- [Corrections](https://netspinhub.com/editorial-policy/#corrections)
+- [Report an error](https://netspinhub.com/contact/)
+
+The website contains affiliate links. The data files do not. 18+
