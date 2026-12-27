@@ -40,3 +40,15 @@ The data comes from [NetSpinHub](https://netspinhub.com/), an independent guide 
 - [Report an error](https://netspinhub.com/contact/)
 
 The website contains affiliate links. The data files do not. 18+
+
+## Relax Gaming games
+
+[relaxspin-rtp-data](https://github.com/lucknggamer/relaxspin-rtp-data) lists the default RTP of 438 games on the Relax Gaming platform and the other RTP versions we could identify, as CSV and JSON, under CC BY 4.0. Of the 438 games, 170 have at least one other version, and for 87 of those the lowest is under 90%.
+
+The data comes from [RelaxSpin](https://relaxspin.app/), an independent guide to free Relax Gaming demos. It is not the game studio, whose website is [relax-gaming.com](https://www.relax-gaming.com/).
+
+- [RTP benchmarks](https://relaxspin.app/rtp-benchmarks/)
+- [How the figures are checked](https://relaxspin.app/how-we-test/#spec-check)
+- [Corrections](https://relaxspin.app/how-we-test/#corrections)
+
+The website contains affiliate links. The data files do not. 18+
