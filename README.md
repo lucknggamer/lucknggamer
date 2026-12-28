@@ -52,3 +52,16 @@ The data comes from [RelaxSpin](https://relaxspin.app/), an independent guide to
 - [Corrections](https://relaxspin.app/how-we-test/#corrections)
 
 The website contains affiliate links. The data files do not. 18+
+
+## Nolimit City games
+
+[nolimithub-math-data](https://github.com/lucknggamer/nolimithub-math-data) lists the published RTP, volatility, hit rate and maximum win of 148 Nolimit City games as JSON, under CC BY 4.0. Of the 148 games, 143 are released and five are locked previews. For 121 games it also has the cost and RTP of each Bonus Buy option.
+
+The data comes from [NolimitHub](https://nolimithub.app/), an independent guide to Nolimit City demo games. It is not the game studio, whose website is [nolimitcity.com](https://nolimitcity.com/).
+
+- [Bonus Buy prices](https://nolimithub.app/bonus-buy-prices/)
+- [Volatility ranking](https://nolimithub.app/volatility/)
+- [How the figures are checked](https://nolimithub.app/editorial-policy/)
+- [Corrections](https://nolimithub.app/editorial-policy/#corrections)
+
+The website contains affiliate links. The data files do not. 18+
